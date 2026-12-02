@@ -33,6 +33,9 @@ students:
     role: PhD student
     interests: In vitro–in vivo translation of phage therapy
     email: yjhongx@yuhs.ac
+  - name: Jun Hwan Kim
+    role: Undergraduate intern, Department of Mathematics, Konkuk University; joining as a graduate student in 2027
+    interests: Evolutionary game theory and PDE models of phage therapy for lung biofilms
 
 # Graduate students of the Department of Clinical Pharmacology advised by other faculty,
 # shown in their own section on the People page.
