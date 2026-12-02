@@ -7,7 +7,8 @@
     <h2>Contact</h2>
     <p><strong>{{ site.contact.pi }}</strong><br><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></p>
     <address>{{ site.contact.address | trim | replace('\n', '<br>'|safe) }}</address>
-    <p><a href="{{ site.contact.department_url }}">Department of Clinical Pharmacology website →</a></p>
+    <p><a href="{{ site.contact.map_url }}">Open in Google Maps →</a></p>
+    <p><a href="{{ site.contact.department_url }}">Department of Clinical Pharmacology, Severance Hospital →</a></p>
   </aside>
 </div>
 {% endblock %}

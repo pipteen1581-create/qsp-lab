@@ -4,7 +4,7 @@
 <div class="wrap narrow">
   {% for n in news %}
   <article class="news-item" id="{{ n.date }}-{{ loop.index }}">
-    <time datetime="{{ n.date }}">{{ n.date.strftime('%B %d, %Y') }}</time>
+    <time datetime="{{ n.date }}">{{ n.date_long }}</time>
     <h2>{{ n.title }}</h2>
     {% if n.image %}<img src="/img/news/{{ n.image }}" alt="" loading="lazy">{% endif %}
     {{ n.body_html }}

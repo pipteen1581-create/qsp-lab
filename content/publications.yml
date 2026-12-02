@@ -9,10 +9,19 @@
 #    doi: 10.xxxx/xxxxx                    # preferred; makes a "DOI" link
 #    url: https://...                      # optional: use if there is no DOI
 #    type: review                          # optional: review | preprint | book
-#    tags: [phage]                         # optional: phage, autophagy, pkpd, anesthesia
+#    tags: [phage]                         # optional: phage, autophagy, pkpd, anesthesia, methods
 #
+#  Policy: papers with the PI as first (*) or corresponding (ǂ) author, or a lab member as first author.
 #  Names listed under highlight_authors in site.yml are shown in bold.
 # ─────────────────────────────────────────────────────────────
+
+- year: 2026
+  authors: Chae D.
+  title: 'TenQSP: verified, differentiable, structured-population PDE models for pharmacometrics and quantitative systems pharmacology'
+  journal: bioRxiv
+  type: preprint
+  doi: 10.64898/2026.11.25.769345
+  tags: [methods, pkpd]
 
 - year: 2026
   authors: Jung HE, Bang CS, Ahn JY, Jung HY, Lee SM, Kim SW, Chae Dǂ, Gong EJǂ.
@@ -29,8 +38,8 @@
   tags: [phage]
 
 - year: 2025
-  authors: Kim J, Chandani S, Kim TW, Lee S, Lee G, Jung D, Hwang M, Kang S, Park HS, Kim H, An HJ, Chae Dǂ, Shim BYǂ, Kim Jǂ.
-  title: Autophagy inhibition enhances sensitivity of alpelisib in PI3K–mutated non-small cell lung cancer
+  authors: Kim J, Shrestha C, Kim TW, Lee S, Lee G, Jung D, Hwang M, Kang S, Park HS, Kim H, An HJ, Chae Dǂ, Shim BYǂ, Kim Jǂ.
+  title: Autophagy inhibition enhances sensitivity of alpelisib in PI3K-mutated non-small cell lung cancer
   journal: Biomedicine & Pharmacotherapy
   doi: 10.1016/j.biopha.2025.118620
   tags: [autophagy]
@@ -43,7 +52,14 @@
   tags: [autophagy]
 
 - year: 2025
-  authors: Xu Jiang, Cha JS, Jin BH, Kim CO, Chae Dǂ.
+  authors: Mo KH, Chae D, Jung YS, Jin BH, Keum DH, Choi MK, Cha JS, Park MS, Kim CO.
+  title: Application of population pharmacokinetic modeling of SVG-101 to evaluate proper dose selection
+  journal: Translational and Clinical Pharmacology
+  doi: 10.12793/tcp.2025.33.e14
+  tags: [pkpd]
+
+- year: 2025
+  authors: Jiang X, Cha JS, Jin BH, Kim CO, Chae Dǂ.
   title: Population Pharmacokinetic–Pharmacodynamic Modeling of Granulocyte Colony‐Stimulating Factor to Optimize Dosing and Timing for CD34+ Cell Harvesting
   journal: Clinical and Translational Science
   doi: 10.1111/cts.70121
@@ -66,7 +82,7 @@
 - year: 2024
   authors: Jung YS, Jin BH, Park MS, Kim COǂ, Chae Dǂ.
   title: 'Population pharmacokinetic-pharmacodynamic modeling of clopidogrel for dose regimen optimization based on CYP2C19 phenotypes: A proof of concept study'
-  journal: CPT-Pharmacometrics & Systems Pharmacology
+  journal: 'CPT: Pharmacometrics & Systems Pharmacology'
   doi: 10.1002/psp4.13053
   tags: [pkpd]
 
@@ -113,7 +129,7 @@
   url: https://www.mdpi.com/2077-0383/11/9/2643
   tags: [anesthesia]
 
-- year: 2021
+- year: 2022
   authors: Park KM, Kim NY, Kim KJ, Oh C, Chae Dǂ, Kim SYǂ.
   title: A Simple Risk Scoring System for Predicting the Occurrence of Aspiration Pneumonia After Gastric Endoscopic Submucosal Dissection
   journal: Anesthesia & Analgesia
@@ -130,21 +146,21 @@
 - year: 2021
   authors: Chae D*, Chung SJ, Lee PH, Park K.
   title: Predicting the longitudinal changes of levodopa dose requirements in Parkinson’s disease using item response theory assessment of real-world Unified Parkinson’s Disease Rating Scale
-  journal: CPT Pharmacometrics Syst Pharmacol
+  journal: 'CPT: Pharmacometrics & Systems Pharmacology'
   doi: 10.1002/psp4.12632
   tags: [pkpd]
 
 - year: 2021
   authors: Kim NY*, Chae D*, Lee J, Kang B, Park K, Kim SY.
   title: 'Development of a risk scoring system for predicting acute kidney injury after minimally invasive partial and radical nephrectomy: a retrospective study'
-  journal: Surg Endosc
+  journal: Surgical Endoscopy
   doi: 10.1007/s00464-020-07545-0
   tags: [anesthesia]
 
 - year: 2020
   authors: Chae D*, Lee J*, Lee N*, Park K, Moon SJ, Kim HH.
   title: Chemical Controllable Gene Drive in Drosophila
-  journal: ACS Synth Biol
+  journal: ACS Synthetic Biology
   doi: 10.1021/acssynbio.0c00117
   tags: []
 
@@ -158,7 +174,7 @@
 - year: 2020
   authors: Chae D.
   title: Data science and machine learning in anesthesiology
-  journal: Korean J Anesthesiol
+  journal: Korean Journal of Anesthesiology
   type: review
   doi: 10.4097/kja.20124
   tags: [anesthesia]
@@ -166,34 +182,34 @@
 - year: 2019
   authors: Kim D*, Chae D*, Shim CY, Cho IJ, Hong GR, Park K, et al.
   title: Predicting Disease Progression in Patients with Bicuspid Aortic Stenosis Using Mathematical Modeling
-  journal: J Clin Med
+  journal: Journal of Clinical Medicine
   url: https://www.mdpi.com/2077-0383/8/9/1302
   tags: [pkpd]
 
 - year: 2018
   authors: Chae D*, Park K.
   title: An item response theory based integrated model of headache, nausea, photophobia, and phonophobia in migraine patients
-  journal: J Pharmacokinet Pharmacodyn
+  journal: Journal of Pharmacokinetics and Pharmacodynamics
   doi: 10.1007/s10928-018-9602-0
   tags: [pkpd]
 
 - year: 2018
   authors: Chae D*, Nam CM, Kim JH, Lee CK, Kim SS, Kim HS, et al.
   title: A Prediction Model of Tumor Progression and Survival in HER2-Positive Metastatic Gastric Cancer Patients Treated with Trastuzumab and Chemotherapy
-  journal: AAPS J
+  journal: The AAPS Journal
   doi: 10.1208/s12248-018-0223-8
   tags: [pkpd]
 
 - year: 2018
   authors: Chae D*, Son M, Kim Y, Son H, Park K.
   title: Mechanistic Model for Blood Pressure and Heart Rate Changes Produced by Telmisartan in Human Beings
-  journal: Basic Clin Pharmacol Toxicol
+  journal: Basic & Clinical Pharmacology & Toxicology
   doi: 10.1111/bcpt.12856
   tags: [pkpd]
 
 - year: 2016
   authors: Kim SY*, Chae DW*, Chun YM, Jeong KH, Park K, Han DW.
   title: Modelling of the Effect of End-Tidal Carbon Dioxide on Cerebral Oxygen Saturation in Beach Chair Position under General Anaesthesia
-  journal: Basic Clin Pharmacol Toxicol
+  journal: Basic & Clinical Pharmacology & Toxicology
   doi: 10.1111/bcpt.12549
   tags: [anesthesia]

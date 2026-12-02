@@ -1,0 +1,63 @@
+# ─────────────────────────────────────────────────────────────
+#  SOFTWARE — one block per package, shown on the Software page.
+#  "features" and "examples" are lists; add or remove lines freely.
+#  Markdown is allowed in "description" (e.g. *italic*, [link](https://...)).
+# ─────────────────────────────────────────────────────────────
+
+- name: TenQSP
+  tagline: Structured-population PDEs for quantitative systems pharmacology, in JAX
+  description: |
+    Many pharmacometric and QSP models contain quantities that are distributed over an attribute
+    — time since dosing or infection, cell maturation, depth in a tissue, phenotype — rather than
+    held in a well-mixed compartment. Because established population-modeling software does not
+    solve partial differential equations, this structure is usually approximated with chains of
+    transit compartments or discretized by hand.
+
+    TenQSP lets you write these models directly as PDEs. Each population is a tensor with one
+    continuous or categorical axis per attribute, coupled to ordinary compartments and dosing events.
+    The aim is to let ODE modelers step into PDE modeling without first becoming numerical analysts.
+  features:
+    - Models written as equations in a compact text format, or built step by step in Python
+    - Continuous axes (age, maturation, dormancy, depth) and categorical axes (phenotype, organ, tissue space)
+    - Conservative finite-volume discretization, with a ledger that tracks mass balance for every cell, molecule or phage
+    - Exact gradients with respect to parameters, dose amounts and dose times through JAX automatic differentiation
+    - Stiff solvers (SciPy or JAX), a fast native CPU backend, and optional GPU batch simulation
+    - Verified on 12 reference models — all 78 checks against closed forms, published ODE models and mass balance pass
+  examples: Transit compartments, Friberg myelosuppression, whole-body PBPK, HIV infection age, persisters and dormancy, biofilm penetration, phage plaque fronts
+  image: software-tenqsp.jpg
+  image_caption: Successive generations of an age-structured population (McKendrick–von Foerster), simulated with TenQSP.
+  install: pip install tenqsp
+  version: "0.9.2"
+  requires: Python 3.12+ · Linux, macOS, Windows
+  license: Apache 2.0
+  links:
+    - { label: Documentation, url: "https://tenqsp.github.io/tenqsp/" }
+    - { label: GitHub, url: "https://github.com/tenqsp/tenqsp" }
+    - { label: PyPI, url: "https://pypi.org/project/tenqsp/" }
+    - { label: Preprint, url: "https://doi.org/10.64898/2026.11.25.769345" }
+  cite: "[doi:10.5281/zenodo.23804658](https://doi.org/10.5281/zenodo.23804658) (all versions), and the [bioRxiv preprint](https://doi.org/10.64898/2026.11.25.769345)"
+
+- name: TenQSP-fit
+  tagline: Fitting TenQSP models to data, with a diagnosis of what the data can and cannot determine
+  description: |
+    The companion package to TenQSP. It fits individual and population models — from ordinary
+    compartment models to structured populations over age, size or depth — to NONMEM-formatted data.
+    Fits are written as text after the model, in the way NONMEM, Monolix and nlmixr2 users write one,
+    or built in Python.
+  features:
+    - "Three estimation methods: multi-start optimization (least squares or maximum likelihood), the Laplace approximation (FOCE-I) for population fits, and NUTS posterior sampling"
+    - Exact gradients from TenQSP for every method
+    - A built-in "doctor" that reports ridges, poorly determined quantities, multiple optima, estimates at bounds and shrinkage
+    - Profile likelihoods, goodness-of-fit plots, visual predictive checks, NONMEM-style tables and predictions for new regimens
+    - NONMEM-style or R-style data (CSV or pandas), with censoring below the limit of quantification (M3)
+  examples: Theophylline population PK, phenobarbital in newborns, myelosuppression dose finding, warfarin covariates — each checked against published or reference fits (NONMEM, Monolix, R)
+  install: pip install tenqsp-fit
+  version: "0.3.1"
+  status: Early development — the interface may still change.
+  requires: Python 3.12+ · CPU
+  license: Apache 2.0
+  links:
+    - { label: Documentation, url: "https://tenqsp.github.io/tenqsp-fit/" }
+    - { label: GitHub, url: "https://github.com/tenqsp/tenqsp-fit" }
+    - { label: PyPI, url: "https://pypi.org/project/tenqsp-fit/" }
+  cite: "[doi:10.5281/zenodo.24040995](https://doi.org/10.5281/zenodo.24040995)"

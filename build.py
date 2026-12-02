@@ -37,6 +37,7 @@ TAG_LABELS = {
     "autophagy": "Autophagy",
     "pkpd": "PK/PD & disease modeling",
     "anesthesia": "Anesthesia & clinical data science",
+    "methods": "Methods & software",
 }
 
 
@@ -117,6 +118,7 @@ def build():
     people = load_yaml("members.yml")
     pubs = load_yaml("publications.yml") or []
     news = load_yaml("news.yml") or []
+    software = load_yaml("software.yml") if (CONTENT / "software.yml").exists() else []
 
     for i, p in enumerate(pubs):
         for key in ("year", "authors", "title", "journal"):
@@ -134,7 +136,11 @@ def build():
     for i, n in enumerate(news):
         if not n.get("title") or not n.get("date"):
             raise ContentError(f"content/news.yml: item #{i + 1} needs both 'date' and 'title'")
-        n["date"] = to_date(n["date"], f"content/news.yml item #{i + 1}")
+        raw = str(n["date"])
+        month_only = bool(re.fullmatch(r"\d{4}-\d{2}", raw))
+        n["date"] = to_date(raw + "-01" if month_only else n["date"], f"content/news.yml item #{i + 1}")
+        n["date_long"] = n["date"].strftime("%B %Y" if month_only else "%B %d, %Y")
+        n["date_short"] = n["date"].strftime("%b %Y" if month_only else "%b %d, %Y")
         n["body_html"] = md(n.get("body"))
     news.sort(key=lambda n: n["date"], reverse=True)
 
@@ -145,7 +151,7 @@ def build():
                       trim_blocks=True, lstrip_blocks=True)
     env.filters.update(md=md, md_inline=md_inline, initials=initials)
     env.globals.update(
-        site=site, people=people, pubs=pubs, pub_years=pub_years, news=news,
+        site=site, people=people, software=software, pubs=pubs, pub_years=pub_years, news=news,
         themes=research.get("themes", []), tag_labels=TAG_LABELS,
         year=dt.date.today().year, built=dt.date.today(),
     )
@@ -170,6 +176,8 @@ def build():
     render("people.html", "/people/", page={"title": "People"})
     render("publications.html", "/publications/", page={"title": "Publications"})
     render("news.html", "/news/", page={"title": "News"})
+    if software:
+        render("software.html", "/software/", page={"title": "Software"})
     render("404.html", "/404.html", page={"title": "Page not found"})
 
     site_url = site.get("url", "").rstrip("/")

@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>Software</h1>
+    <p class="lead">Open-source tools developed in our lab. All are free to use under the Apache 2.0 license.</p>
+  </div>
+</section>
+<div class="wrap">
+  {% for s in software %}
+  <article class="card software" id="{{ s.name | lower }}">
+    <header class="sw-head">
+      <div>
+        <h2>{{ s.name }}</h2>
+        <p class="sw-tagline">{{ s.tagline }}</p>
+      </div>
+      <p class="sw-links">{% for l in s.links %}<a class="btn{% if not loop.first %} btn-ghost{% endif %}" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+    </header>
+    <div class="sw-body">
+      <div class="prose">
+        {% if s.image %}<figure class="sw-fig"><img src="/img/{{ s.image }}" alt="{{ s.image_caption }}" loading="lazy"><figcaption>{{ s.image_caption }}</figcaption></figure>{% endif %}
+        {{ s.description | md }}
+        {% if s.features %}<h3>Features</h3><ul>{% for f in s.features %}<li>{{ f | md_inline }}</li>{% endfor %}</ul>{% endif %}
+        {% if s.examples %}<p><strong>Worked examples:</strong> {{ s.examples }}</p>{% endif %}
+      </div>
+      <aside class="sw-side">
+        <code class="sw-install">{{ s.install }}</code>
+        <dl>
+          {% if s.version %}<dt>Version</dt><dd>{{ s.version }}</dd>{% endif %}
+          {% if s.requires %}<dt>Requires</dt><dd>{{ s.requires }}</dd>{% endif %}
+          {% if s.license %}<dt>License</dt><dd>{{ s.license }}</dd>{% endif %}
+          {% if s.cite %}<dt>Cite</dt><dd>{{ s.cite | md_inline }}</dd>{% endif %}
+        </dl>
+        {% if s.status %}<p class="sw-status">{{ s.status }}</p>{% endif %}
+      </aside>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% endblock %}

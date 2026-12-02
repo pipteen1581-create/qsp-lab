@@ -11,7 +11,7 @@
         <a class="btn btn-ghost" href="/contact/">Join the lab</a>
       </p>
     </div>
-    <img class="hero-img" src="/img/welcome.jpg" alt="Illustration of a scientist analysing pharmacokinetic curves at a computer" width="420" height="420">
+    <figure class="hero-fig"><img class="hero-img" src="/img/hero-tenqsp.jpg" alt="Heatmap of successive generations of an age-structured population" width="420" height="420"><figcaption>Generations of an age-structured population, simulated with <a href="/software/#tenqsp">TenQSP</a>.</figcaption></figure>
   </div>
 </section>
 
@@ -25,7 +25,7 @@
       <h2>Latest news</h2>
       {% for n in news[:4] %}
       <div class="news-mini-item">
-        <time datetime="{{ n.date }}">{{ n.date.strftime('%b %d, %Y') }}</time>
+        <time datetime="{{ n.date }}">{{ n.date_short }}</time>
         <a href="/news/#{{ n.date }}-{{ loop.index }}">{{ n.title }}</a>
       </div>
       {% else %}

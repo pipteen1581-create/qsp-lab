@@ -2,11 +2,68 @@
 #  NEWS — newest first is not required; the site sorts by date.
 #  Copy a block, change the fields, save. That's it.
 #
-#  date:   YYYY-MM-DD
+#  date:   YYYY-MM-DD  (or YYYY-MM if the day is unknown)
 #  title:  one line
 #  body:   (optional) a few sentences; Markdown allowed, e.g. [link text](https://...)
 #  image:  (optional) put a file in static/img/news/ and write its name here
 # ─────────────────────────────────────────────────────────────
+
+- date: 2026-11-30
+  title: "TenQSP preprint posted on bioRxiv"
+  body: >
+    Our paper describing TenQSP — verified, differentiable, structured-population PDE models for
+    pharmacometrics and QSP — is now available as a
+    [bioRxiv preprint](https://doi.org/10.64898/2026.11.25.769345).
+    In 12 reference models, TenQSP passed all 78 checks against closed forms, published ODE models and mass balance.
+
+- date: 2026-11-07
+  title: TenQSP-fit released
+  body: >
+    [TenQSP-fit](/software/#tenqsp-fit), the companion package for fitting TenQSP models to data
+    (optimization, FOCE-I and NUTS), is available on PyPI: `pip install tenqsp-fit`.
+
+- date: 2026-10-30
+  title: TenQSP released
+  body: >
+    [TenQSP](/software/#tenqsp), our open-source Python library for writing pharmacometric and QSP models
+    as structured-population PDEs, is available on PyPI: `pip install tenqsp`.
+
+- date: 2026-05-11
+  title: Helicobacter pylori genomics paper published in BMC Microbiology
+  body: >
+    Whole-genome analysis of clinical *H. pylori* strains from Korea, with insights into phylogeny,
+    pan-genome structure and virulence factors. [Read the paper](https://doi.org/10.1186/s12866-026-05130-4).
+
+- date: 2025-11-13
+  title: Model-informed phage therapy paper published in mSystems
+  body: >
+    Jun Seok Cha's mechanistic PKPD model bridges in vitro and in vivo efficacy of phage therapy against
+    multidrug-resistant *Pseudomonas aeruginosa*. [Read the paper](https://doi.org/10.1128/msystems.01384-25).
+
+- date: 2025-10-02
+  title: Alpelisib–autophagy paper published in Biomedicine & Pharmacotherapy
+  body: >
+    With collaborators at the Catholic University of Korea, we showed that autophagy inhibition enhances
+    the sensitivity of PI3K-mutated non-small cell lung cancer to alpelisib.
+    [Read the paper](https://doi.org/10.1016/j.biopha.2025.118620).
+
+- date: 2025-09-26
+  title: Everolimus population PK paper published in Translational and Clinical Pharmacology
+  body: >
+    Kyoung Hoon Mo's population PK analysis of a dispersible everolimus formulation (SVG-101) supports
+    dose selection for adults with swallowing difficulties. [Read the paper](https://doi.org/10.12793/tcp.2025.33.e14).
+
+- date: 2025-08-07
+  title: Beclin-1 systems biology paper published in iScience
+  body: >
+    Jun Seok Cha's model, validated in vitro and in a mouse stroke model, explains the dual role of Beclin-1
+    in ischemic stroke. [Read the paper](https://doi.org/10.1016/j.isci.2025.113270).
+
+- date: 2025-01
+  title: G-CSF PK-PD paper published in Clinical and Translational Science
+  body: >
+    Xu Jiang's population PK-PD model of G-CSF suggests dosing and timing strategies to optimize CD34+ cell
+    harvesting. [Read the paper](https://doi.org/10.1111/cts.70121).
 
 - date: 2026-12-02
   title: Our new lab website is live

@@ -3,7 +3,7 @@
 # ─────────────────────────────────────────────────────────────
 title: Laboratory of Quantitative Systems Pharmacology
 short_title: QSP Lab
-affiliation: Department of Clinical Pharmacology, Yonsei University College of Medicine
+affiliation: Department of Pharmacology, Yonsei University College of Medicine
 tagline: >
   We build mathematical models of drugs, microbes and cells to advance
   new drug development and precision medicine.
@@ -12,17 +12,18 @@ tagline: >
 url: https://pipteen1581.com
 
 # Names written in bold in the publication list (lab members). Match how they appear in author lists.
-highlight_authors: ["Chae D", "Chae DW", "Cha JS", "Keum DH", "Choi MK", "Mo KH", "Xu Jiang", "Hong Y"]
+highlight_authors: ["Chae D", "Chae DW", "Cha JS", "Keum DH", "Choi MK", "Mo KH", "Jiang X", "Hong Y"]
 
 contact:
   pi: Dongwoo Chae, MD/PhD
   email: dongy@yuhs.ac
   # TODO: please check this address / add a room number.
   address: |
-    Department of Clinical Pharmacology
+    Department of Pharmacology
     Yonsei University College of Medicine
     50-1 Yonsei-ro, Seodaemun-gu, Seoul 03722, Republic of Korea
-  department_url: http://sevcpt.yuhs.ac/
+  department_url: http://sevcpt.yuhs.ac/   # Department of Clinical Pharmacology, Severance Hospital
+  map_url: https://www.google.com/maps/search/?api=1&query=Yonsei+University+College+of+Medicine+Seoul
 
 # Top navigation. Order here = order in the menu.
 nav:
@@ -30,6 +31,7 @@ nav:
   - { title: Research, url: /research/ }
   - { title: People, url: /people/ }
   - { title: Publications, url: /publications/ }
+  - { title: Software, url: /software/ }
   - { title: News, url: /news/ }
   - { title: Contact, url: /contact/ }
 
