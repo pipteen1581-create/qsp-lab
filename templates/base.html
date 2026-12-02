@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if permalink == '/' %}{{ site.title }}{% else %}{{ page.title }} · {{ site.short_title }}{% endif %}</title>
+  <link rel="canonical" href="{{ site.url | trim('/') }}{{ permalink }}">
   <meta name="description" content="{{ site.tagline | trim }}">
   <meta property="og:title" content="{{ page.title if permalink != '/' else site.title }}">
   <meta property="og:description" content="{{ site.tagline | trim }}">

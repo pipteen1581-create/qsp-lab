@@ -172,17 +172,19 @@ def build():
     render("news.html", "/news/", page={"title": "News"})
     render("404.html", "/404.html", page={"title": "Page not found"})
 
+    site_url = site.get("url", "").rstrip("/")
     for old, new in (site.get("redirects") or {}).items():
         target = BASE_PATH + new
         d = OUT / old.strip("/")
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(
             f'<!DOCTYPE html><meta charset="utf-8"><title>Moved</title>'
-            f'<link rel="canonical" href="{target}"><meta http-equiv="refresh" content="0; url={target}">'
+            f'<link rel="canonical" href="{site_url}{new}"><meta http-equiv="refresh" content="0; url={target}">'
             f'<p>This page has moved to <a href="{target}">{target}</a>.</p>', encoding="utf-8")
 
     base = site.get("url", "").rstrip("/")
     sitemap = "\n".join(f"  <url><loc>{base}{u}</loc></url>" for u in outputs if u.endswith("/"))
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
     (OUT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sitemap}\n</urlset>\n')
     return outputs
