@@ -20,7 +20,7 @@
 
   {% if people.students %}
   <section class="section-sm">
-    <h2>Graduate students &amp; researchers</h2>
+    <h2>Lab members</h2>
     <div class="people-grid">{% for m in people.students %}{% include "_person.html" %}{% endfor %}</div>
   </section>
   {% endif %}
@@ -30,6 +30,14 @@
     <h2>Clinical pharmacology faculty</h2>
     <p class="muted">Faculty of the <a href="{{ site.contact.department_url }}">Department of Clinical Pharmacology, Severance Hospital</a>, with whom we work closely.</p>
     <div class="people-grid">{% for m in people.department %}{% include "_person.html" %}{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  {% if people.department_students %}
+  <section class="section-sm">
+    <h2>Clinical pharmacology graduate students</h2>
+    <p class="muted">Students in the Department of Clinical Pharmacology who are advised by other faculty and collaborate with our lab.</p>
+    <div class="people-grid">{% for m in people.department_students %}{% include "_person.html" %}{% endfor %}</div>
   </section>
   {% endif %}
 

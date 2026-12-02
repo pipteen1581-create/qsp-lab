@@ -17,28 +17,37 @@ pi:
   page: /pi/
 
 students:
-  - name: Do Hoon Keum
-    role: PhD student
-    # interests: one line about research topic (optional)
-    email: kdh@yuhs.ac
   - name: Jun Seok Cha
-    role: PhD student
+    degrees: PhD
+    role: Postdoctoral researcher (PhD 2026)
     interests: Phage therapy and systems biology of autophagy
     email: bluecloud97@yuhs.ac
-  - name: Min Kyu Choi
-    role: PhD student
-    email: cmk4656@yuhs.ac
-  - name: Kyoung Hoon Mo
-    role: PhD student
-    interests: Population pharmacokinetics
-    email: mkhoon0312@yuhs.ac
+    # When he leaves, move him to alumni, e.g.:
+    #   - name: Jun Seok Cha
+    #     role: PhD 2026, postdoc 2026–2027 → Postdoctoral researcher, Rada Savić lab
   - name: Xu Jiang (Wook Kang)
     role: PhD student
-    interests: PK-PD modeling of hematopoietic growth factors
+    interests: Physiologically based pharmacokinetic (PBPK) modeling of phages in healthy and infected hosts
     email: kangwook@yuhs.ac
   - name: Yunjung Hong
     role: PhD student
+    interests: In vitro–in vivo translation of phage therapy
     email: yjhongx@yuhs.ac
+
+# Graduate students of the Department of Clinical Pharmacology advised by other faculty,
+# shown in their own section on the People page.
+department_students:
+  - name: Do Hoon Keum
+    role: PhD student (advisor Min Soo Park)
+    interests: Modeling in vitro phage–antibiotic synergy, in collaboration with our lab
+    email: kdh@yuhs.ac
+  - name: Min Kyu Choi
+    role: PhD student (advisor Min Soo Park)
+    email: cmk4656@yuhs.ac
+  - name: Kyoung Hoon Mo
+    role: PhD student (advisor Min Soo Park)
+    interests: Population pharmacokinetics
+    email: mkhoon0312@yuhs.ac
 
 # Faculty of the Department of Clinical Pharmacology, Severance Hospital, with whom the lab works closely
 department:
