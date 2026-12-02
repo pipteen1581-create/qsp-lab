@@ -39,4 +39,4 @@ From a disease-oriented perspective, his primary focus is on unraveling the comp
 
 **Nurturing future modeling scientists.** He is keen to train future pharmacometricians and quantitative modelers for the pharmaceutical industry and academia. He believes that pharmacometrics and systems pharmacology are fundamentally applied disciplines whose value is greatest when practiced in industry. For this reason, he gives trainees as many opportunities as possible to work with industrial partners.
 
-He is a member of the [Korean Society of Clinical Pharmacology and Therapeutics](https://www.kscpt.org/) and was appointed Chair of [Population Approach Group Korea](https://pagk.co.kr/) as of 2025.
+He is a member of the [Korean Society of Clinical Pharmacology and Therapeutics](https://www.kscpt.org/) and serves as Chair of [Population Approach Group Korea](https://pagk.co.kr/) (2025–2026).
