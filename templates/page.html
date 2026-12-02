@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>{{ page.title }}</h1>
+    {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+  </div>
+</section>
+<div class="wrap">
+  {% if page.themes %}
+  <nav class="toc" aria-label="On this page">
+    {% for t in page.themes %}<a href="#{{ t.anchor }}">{{ t.title }}</a>{% endfor %}
+  </nav>
+  {% endif %}
+  <article class="prose">{{ page.content }}</article>
+</div>
+{% endblock %}

@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">{{ site.affiliation }}</p>
+      <h1>{{ site.title }}</h1>
+      <p class="lead">{{ site.tagline }}</p>
+      <p class="hero-actions">
+        <a class="btn" href="/research/">Our research</a>
+        <a class="btn btn-ghost" href="/contact/">Join the lab</a>
+      </p>
+    </div>
+    <img class="hero-img" src="/img/welcome.jpg" alt="Illustration of a scientist analysing pharmacokinetic curves at a computer" width="420" height="420">
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="two-col">
+    <div class="prose">
+      <h2>Welcome</h2>
+      {{ page.content }}
+    </div>
+    <aside class="card news-mini">
+      <h2>Latest news</h2>
+      {% for n in news[:4] %}
+      <div class="news-mini-item">
+        <time datetime="{{ n.date }}">{{ n.date.strftime('%b %d, %Y') }}</time>
+        <a href="/news/#{{ n.date }}-{{ loop.index }}">{{ n.title }}</a>
+      </div>
+      {% else %}
+      <p class="muted">No news yet.</p>
+      {% endfor %}
+      <a class="more" href="/news/">All news →</a>
+    </aside>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap section">
+    <h2>Research areas</h2>
+    <div class="theme-grid">
+      {% for t in themes %}
+      <a class="theme-card" href="/research/#{{ t.anchor }}">
+        {% if t.image %}<img src="/img/{{ t.image }}" alt="" loading="lazy">{% else %}<span class="theme-ph" aria-hidden="true">{{ t.title | initials }}</span>{% endif %}
+        <span class="theme-body">
+          <strong>{{ t.title }}</strong>
+          <span>{{ t.summary }}</span>
+        </span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2>Recent publications</h2>
+  <ol class="pub-list">
+    {% for p in pubs[:5] %}{% include "_pub.html" %}{% endfor %}
+  </ol>
+  <a class="more" href="/publications/">All publications →</a>
+</section>
+{% endblock %}

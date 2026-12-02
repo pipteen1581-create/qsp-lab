@@ -1,0 +1,44 @@
+# ─────────────────────────────────────────────────────────────
+#  Site-wide settings. Edit text here; it appears on every page.
+# ─────────────────────────────────────────────────────────────
+title: Laboratory of Quantitative Systems Pharmacology
+short_title: QSP Lab
+affiliation: Department of Clinical Pharmacology, Yonsei University College of Medicine
+tagline: >
+  We build mathematical models of drugs, microbes and cells to advance
+  new drug development and precision medicine.
+
+# Public address of the site (used for links shared on social media / search engines).
+url: https://pipteen1581.com
+
+# Names written in bold in the publication list (lab members). Match how they appear in author lists.
+highlight_authors: ["Chae D", "Chae DW", "Cha JS", "Keum DH", "Choi MK", "Mo KH", "Xu Jiang", "Hong Y"]
+
+contact:
+  pi: Dongwoo Chae, MD/PhD
+  email: dongy@yuhs.ac
+  # TODO: please check this address / add a room number.
+  address: |
+    Department of Clinical Pharmacology
+    Yonsei University College of Medicine
+    50-1 Yonsei-ro, Seodaemun-gu, Seoul 03722, Republic of Korea
+  department_url: http://sevcpt.yuhs.ac/
+
+# Top navigation. Order here = order in the menu.
+nav:
+  - { title: Home, url: / }
+  - { title: Research, url: /research/ }
+  - { title: People, url: /people/ }
+  - { title: Publications, url: /publications/ }
+  - { title: News, url: /news/ }
+  - { title: Contact, url: /contact/ }
+
+# Old WordPress addresses → new pages, so existing links and bookmarks keep working.
+redirects:
+  /laboratory-of-quantitative-systems-pharmacology/: /
+  /about-the-principal-investigator/: /pi/
+  /members/: /people/
+  /collaborators/: /people/#collaborators
+  /selected-publications/: /publications/
+
+footer_note: "© {year} Dongwoo Chae. All rights reserved."

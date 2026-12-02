@@ -1,0 +1,199 @@
+# ─────────────────────────────────────────────────────────────
+#  PUBLICATIONS — the page groups these by year automatically.
+#  To add a paper, copy a block to the top and edit it:
+#
+#  - year: 2027
+#    authors: Kim AB, Lee CD, Chae Dǂ.      # * = first author, ǂ = corresponding
+#    title: Paper title without a final period
+#    journal: Journal Name
+#    doi: 10.xxxx/xxxxx                    # preferred; makes a "DOI" link
+#    url: https://...                      # optional: use if there is no DOI
+#    type: review                          # optional: review | preprint | book
+#    tags: [phage]                         # optional: phage, autophagy, pkpd, anesthesia
+#
+#  Names listed under highlight_authors in site.yml are shown in bold.
+# ─────────────────────────────────────────────────────────────
+
+- year: 2026
+  authors: Jung HE, Bang CS, Ahn JY, Jung HY, Lee SM, Kim SW, Chae Dǂ, Gong EJǂ.
+  title: 'Genomic characterization of clinical Helicobacter pylori strains from Korea: insights into phylogeny, pan-genome structure, and virulence factors'
+  journal: BMC Microbiology
+  doi: 10.1186/s12866-026-05130-4
+  tags: []
+
+- year: 2025
+  authors: Cha JS, Kim K, You HJ, Kim D, Park HH, Heo SJ, Kim CO, Jin BH, Yong Dǂ, Chae Dǂ.
+  title: 'Model-informed development of bacteriophage therapy: bridging in vitro and in vivo efficacy against multidrug-resistant Pseudomonas aeruginosa'
+  journal: mSystems
+  doi: 10.1128/msystems.01384-25
+  tags: [phage]
+
+- year: 2025
+  authors: Kim J, Chandani S, Kim TW, Lee S, Lee G, Jung D, Hwang M, Kang S, Park HS, Kim H, An HJ, Chae Dǂ, Shim BYǂ, Kim Jǂ.
+  title: Autophagy inhibition enhances sensitivity of alpelisib in PI3K–mutated non-small cell lung cancer
+  journal: Biomedicine & Pharmacotherapy
+  doi: 10.1016/j.biopha.2025.118620
+  tags: [autophagy]
+
+- year: 2025
+  authors: Cha JS, Kim J, Cho J, Lee Jǂ, Kim Jǂ, Chae Dǂ.
+  title: The elucidation of the dual role of Beclin-1 in ischemic stroke through systems biology modeling
+  journal: iScience
+  doi: 10.1016/j.isci.2025.113270
+  tags: [autophagy]
+
+- year: 2025
+  authors: Xu Jiang, Cha JS, Jin BH, Kim CO, Chae Dǂ.
+  title: Population Pharmacokinetic–Pharmacodynamic Modeling of Granulocyte Colony‐Stimulating Factor to Optimize Dosing and Timing for CD34+ Cell Harvesting
+  journal: Clinical and Translational Science
+  doi: 10.1111/cts.70121
+  tags: [pkpd]
+
+- year: 2024
+  authors: Chae D*, Kim HC*, Park HH, Yoo J, Park YG, Kwak KW, Kim D, Park J, Han DW.
+  title: 'Quantitative Analysis of the Effect of Neuromuscular Blockade on Motor-Evoked Potentials in Patients Undergoing Brain Tumor Removal Surgery: A Prospective, Single-Arm, Open-Label Observational Study'
+  journal: Journal of Clinical Medicine
+  url: https://www.mdpi.com/2077-0383/13/15/4281
+  tags: [anesthesia]
+
+- year: 2024
+  authors: Yoon S, Jin BH, Kim CO, Park K, Park MSǂ, Chae Dǂ.
+  title: Pharmacokinetic Modeling of Bepotastine for Determination of Optimal Dosage Regimen in Pediatric Patients with Allergic Rhinitis or Urticaria
+  journal: Pharmaceutics
+  url: https://www.mdpi.com/1999-4923/16/3/334
+  tags: [pkpd]
+
+- year: 2024
+  authors: Jung YS, Jin BH, Park MS, Kim COǂ, Chae Dǂ.
+  title: 'Population pharmacokinetic-pharmacodynamic modeling of clopidogrel for dose regimen optimization based on CYP2C19 phenotypes: A proof of concept study'
+  journal: CPT-Pharmacometrics & Systems Pharmacology
+  doi: 10.1002/psp4.13053
+  tags: [pkpd]
+
+- year: 2023
+  authors: Chae D.
+  title: 'Phage-host-immune system dynamics in bacteriophage therapy: basic principles and mathematical models'
+  journal: Translational and Clinical Pharmacology
+  type: review
+  doi: 10.12793/tcp.2023.31.e17
+  tags: [phage]
+
+- year: 2022
+  authors: Jung S, Park K, Ihn K, Kim SJ, Kim MD, Chae Dǂ, Koo BNǂ.
+  title: Predicting graft failure in pediatric liver transplantation based on early biomarkers using machine learning models
+  journal: Scientific Reports
+  url: https://www.nature.com/articles/s41598-022-25900-0
+  tags: [anesthesia]
+
+- year: 2022
+  authors: Chae D*, Kim HC*, Song Y, Choi YS, Han DW.
+  title: 'Pharmacodynamic analysis of intravenous bolus remimazolam for loss of consciousness in patients undergoing general anaesthesia: a randomised, prospective, double-blind study'
+  journal: British Journal of Anaesthesia
+  url: https://www.bjanaesthesia.org/article/S0007-0912(22)00158-1/fulltext
+  tags: [anesthesia, pkpd]
+
+- year: 2022
+  authors: Chae D*, Kim NY*, Kim HJ, Kim TL, Kang SJ, Kim SY.
+  title: A risk scoring system integrating postoperative factors for predicting early mortality after major non-cardiac surgery
+  journal: Clinical and Translational Science
+  doi: 10.1111/cts.13356
+  tags: [anesthesia]
+
+- year: 2022
+  authors: Park SJ, Park KM, Lee JG, Choi TY, Heo ST, Koo BNǂ, Chae Dǂ.
+  title: Development of Machine Learning Models Predicting Estimated Blood Loss during Liver Transplant Surgery
+  journal: Journal of Personalized Medicine
+  url: https://www.mdpi.com/2075-4426/12/7/1028
+  tags: [anesthesia]
+
+- year: 2022
+  authors: Lee B, Kim MH, Kong HJ, Shin HJ, Yang S, Kim NYǂ, Chae Dǂ.
+  title: 'Effects of Remimazolam vs. Sevoflurane Anesthesia on Intraoperative Hemodynamics in Patients with Gastric Cancer Undergoing Robotic Gastrectomy: A Propensity Score-Matched Analysis'
+  journal: Journal of Clinical Medicine
+  url: https://www.mdpi.com/2077-0383/11/9/2643
+  tags: [anesthesia]
+
+- year: 2021
+  authors: Park KM, Kim NY, Kim KJ, Oh C, Chae Dǂ, Kim SYǂ.
+  title: A Simple Risk Scoring System for Predicting the Occurrence of Aspiration Pneumonia After Gastric Endoscopic Submucosal Dissection
+  journal: Anesthesia & Analgesia
+  url: https://journals.lww.com/anesthesia-analgesia/fulltext/2022/01000/a_simple_risk_scoring_system_for_predicting_the.17.aspx
+  tags: [anesthesia]
+
+- year: 2021
+  authors: Chae D*, Kim NY*, Kim KJ, Park K, Oh C, Kim SY.
+  title: Predictive models for chronic kidney disease after radical or partial nephrectomy in renal cell cancer using early postoperative serum creatinine levels
+  journal: Journal of Translational Medicine
+  doi: 10.1186/s12967-021-02976-2
+  tags: [anesthesia]
+
+- year: 2021
+  authors: Chae D*, Chung SJ, Lee PH, Park K.
+  title: Predicting the longitudinal changes of levodopa dose requirements in Parkinson’s disease using item response theory assessment of real-world Unified Parkinson’s Disease Rating Scale
+  journal: CPT Pharmacometrics Syst Pharmacol
+  doi: 10.1002/psp4.12632
+  tags: [pkpd]
+
+- year: 2021
+  authors: Kim NY*, Chae D*, Lee J, Kang B, Park K, Kim SY.
+  title: 'Development of a risk scoring system for predicting acute kidney injury after minimally invasive partial and radical nephrectomy: a retrospective study'
+  journal: Surg Endosc
+  doi: 10.1007/s00464-020-07545-0
+  tags: [anesthesia]
+
+- year: 2020
+  authors: Chae D*, Lee J*, Lee N*, Park K, Moon SJ, Kim HH.
+  title: Chemical Controllable Gene Drive in Drosophila
+  journal: ACS Synth Biol
+  doi: 10.1021/acssynbio.0c00117
+  tags: []
+
+- year: 2020
+  authors: Chae D*, Kim SY*, Song Y, Baek W, Shin H, Park K, et al.
+  title: Dynamic predictive model for postoperative nausea and vomiting for intravenous fentanyl patient-controlled analgesia
+  journal: Anaesthesia
+  doi: 10.1111/anae.14849
+  tags: [anesthesia]
+
+- year: 2020
+  authors: Chae D.
+  title: Data science and machine learning in anesthesiology
+  journal: Korean J Anesthesiol
+  type: review
+  doi: 10.4097/kja.20124
+  tags: [anesthesia]
+
+- year: 2019
+  authors: Kim D*, Chae D*, Shim CY, Cho IJ, Hong GR, Park K, et al.
+  title: Predicting Disease Progression in Patients with Bicuspid Aortic Stenosis Using Mathematical Modeling
+  journal: J Clin Med
+  url: https://www.mdpi.com/2077-0383/8/9/1302
+  tags: [pkpd]
+
+- year: 2018
+  authors: Chae D*, Park K.
+  title: An item response theory based integrated model of headache, nausea, photophobia, and phonophobia in migraine patients
+  journal: J Pharmacokinet Pharmacodyn
+  doi: 10.1007/s10928-018-9602-0
+  tags: [pkpd]
+
+- year: 2018
+  authors: Chae D*, Nam CM, Kim JH, Lee CK, Kim SS, Kim HS, et al.
+  title: A Prediction Model of Tumor Progression and Survival in HER2-Positive Metastatic Gastric Cancer Patients Treated with Trastuzumab and Chemotherapy
+  journal: AAPS J
+  doi: 10.1208/s12248-018-0223-8
+  tags: [pkpd]
+
+- year: 2018
+  authors: Chae D*, Son M, Kim Y, Son H, Park K.
+  title: Mechanistic Model for Blood Pressure and Heart Rate Changes Produced by Telmisartan in Human Beings
+  journal: Basic Clin Pharmacol Toxicol
+  doi: 10.1111/bcpt.12856
+  tags: [pkpd]
+
+- year: 2016
+  authors: Kim SY*, Chae DW*, Chun YM, Jeong KH, Park K, Han DW.
+  title: Modelling of the Effect of End-Tidal Carbon Dioxide on Cerebral Oxygen Saturation in Beach Chair Position under General Anaesthesia
+  journal: Basic Clin Pharmacol Toxicol
+  doi: 10.1111/bcpt.12549
+  tags: [anesthesia]

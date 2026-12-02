@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head"><div class="wrap"><h1>{{ page.title }}</h1></div></section>
+<div class="wrap two-col">
+  <article class="prose">{{ page.content }}</article>
+  <aside class="card">
+    <h2>Contact</h2>
+    <p><strong>{{ site.contact.pi }}</strong><br><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></p>
+    <address>{{ site.contact.address | trim | replace('\n', '<br>'|safe) }}</address>
+    <p><a href="{{ site.contact.department_url }}">Department of Clinical Pharmacology website →</a></p>
+  </aside>
+</div>
+{% endblock %}

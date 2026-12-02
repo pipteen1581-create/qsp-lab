@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>Publications</h1>
+    <p class="lead">Selected articles in which the PI is first (*) or corresponding (ǂ) author. Lab members are shown in bold.</p>
+  </div>
+</section>
+<div class="wrap">
+  <div class="pub-tools" role="search">
+    <input type="search" id="pub-q" placeholder="Search title, author, journal…" aria-label="Search publications">
+    <div class="chips" role="group" aria-label="Filter by topic">
+      <button type="button" class="chip" aria-pressed="true" data-tag="">All</button>
+      {% for key, label in tag_labels.items() %}
+      <button type="button" class="chip" aria-pressed="false" data-tag="{{ key }}">{{ label }}</button>
+      {% endfor %}
+    </div>
+    <p class="muted" id="pub-count" aria-live="polite">{{ pubs | length }} publications</p>
+  </div>
+  {% for yr, items in pub_years %}
+  <section class="pub-year" data-year="{{ yr }}">
+    <h2>{{ yr }}</h2>
+    <ol class="pub-list">
+      {% for p in items %}{% include "_pub.html" %}{% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
+  <p class="muted small">For a complete list, see <a href="https://scholar.google.com/citations?user=hbBKCFMAAAAJ">Google Scholar</a>.</p>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/js/publications.js" defer></script>{% endblock %}

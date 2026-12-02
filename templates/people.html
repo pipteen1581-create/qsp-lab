@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>People</h1>
+    <p class="lead">Our lab is part of a larger team of clinical pharmacologists specializing in theoretical and computational research, including PK/PD modeling and medical data science.</p>
+  </div>
+</section>
+<div class="wrap">
+  {% set pi = people.pi %}
+  <section class="pi-card card">
+    <img src="/img/people/{{ pi.photo }}" alt="Photo of {{ pi.name }}">
+    <div>
+      <p class="eyebrow">Principal Investigator</p>
+      <h2><a href="{{ pi.page }}">{{ pi.name }}, {{ pi.degrees }}</a></h2>
+      <p>{{ pi.role }}<br>{{ site.affiliation }}</p>
+      <p><a href="mailto:{{ pi.email }}">{{ pi.email }}</a> · <a href="{{ pi.page }}">Full profile →</a></p>
+    </div>
+  </section>
+
+  {% if people.students %}
+  <section class="section-sm">
+    <h2>Graduate students &amp; researchers</h2>
+    <div class="people-grid">{% for m in people.students %}{% include "_person.html" %}{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  {% if people.department %}
+  <section class="section-sm">
+    <h2>Department faculty</h2>
+    <p class="muted">Professors and lecturers of the <a href="{{ site.contact.department_url }}">Department of Clinical Pharmacology</a>.</p>
+    <div class="people-grid">{% for m in people.department %}{% include "_person.html" %}{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  {% if people.alumni %}
+  <section class="section-sm">
+    <h2>Alumni</h2>
+    <ul class="alumni">{% for m in people.alumni %}<li><strong>{{ m.name }}</strong>{% if m.role %} — {{ m.role }}{% endif %}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+
+  {% if people.collaborators %}
+  <section class="section-sm" id="collaborators">
+    <h2>Collaborators</h2>
+    <p class="muted">As a quantitative systems pharmacology lab, strong partnerships with wet-lab researchers are critical to our work.</p>
+    <div class="collab-grid">
+      {% for c in people.collaborators %}
+      <div class="card collab">
+        <strong>{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</strong>
+        <span class="muted">{{ c.affiliation }}</span>
+        <p>{{ c.description }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

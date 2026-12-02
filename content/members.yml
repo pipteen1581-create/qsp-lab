@@ -1,0 +1,75 @@
+# ─────────────────────────────────────────────────────────────
+#  PEOPLE
+#  To add someone: copy an entry, change the fields, save.
+#  To move someone to alumni: cut their entry and paste it under "alumni".
+#
+#  photo: put a square-ish image in static/img/people/ and write its file name.
+#         Leave it out and initials are shown instead.
+#  All fields except "name" are optional.
+# ─────────────────────────────────────────────────────────────
+
+pi:
+  name: Dongwoo Chae
+  degrees: MD, PhD
+  role: Associate Professor of Pharmacometrics
+  photo: dongwoo-chae.jpg
+  email: dongy@yuhs.ac
+  page: /pi/
+
+students:
+  - name: Do Hoon Keum
+    role: PhD student
+    # interests: one line about research topic (optional)
+    email: kdh@yuhs.ac
+  - name: Jun Seok Cha
+    role: PhD student
+    email: bluecloud97@yuhs.ac
+  - name: Min Kyu Choi
+    role: PhD student
+    email: cmk4656@yuhs.ac
+  - name: Kyung Hoon Mo
+    role: PhD student
+    email: mkhoon0312@yuhs.ac
+  - name: Xu Jiang (Wook Kang)
+    role: PhD student
+    email: kangwook@yuhs.ac
+  - name: Yunjung Hong
+    role: PhD student
+    email: yjhongx@yuhs.ac
+
+# Faculty of the Department of Clinical Pharmacology
+department:
+  - name: Min Soo Park
+    degrees: MD, PhD
+    role: Professor of Pediatrics and Clinical Pharmacology, Yonsei University College of Medicine
+  - name: Choon Ok Kim
+    degrees: MD, PhD
+    role: Clinical Associate Professor of Clinical Pharmacology, Clinical Trial Center, Severance Hospital
+  - name: SukYong Yoon
+    degrees: MD, PhD
+    role: Clinical Assistant Professor of Clinical Pharmacology, Clinical Trial Center, Severance Hospital
+
+# Former members. Example:
+#  - name: Gil-Dong Hong
+#    role: MS 2023 → Pharmacometrician, Some Pharma Co.
+alumni: []
+
+collaborators:
+  - name: Prof. Jung Ho Lee
+    affiliation: Eulji University College of Medicine
+    url: https://grad.eulji.ac.kr/gme/index.html?menuno=6460&id=30175&type=F&gubun=view
+    description: >
+      Has supported our lab with various in vivo studies. For autophagy research, he performed
+      in vivo mouse ischemia studies to elucidate the effect of Beclin-1 knockdown on infarct size.
+  - name: Prof. Ji Yoon Kim
+    affiliation: The Catholic University of Korea College of Medicine
+    url: https://sardius86.wixsite.com/kimlaboratory
+    description: >
+      A close partner in our autophagy research. In vitro Beclin-1 knockdown and overexpression
+      assays from her lab provided strong verification of our model predictions.
+  - name: Drug discovery team, Microbiotix
+    affiliation: Microbiotix
+    url: https://microbiotix.co.kr/
+    description: >
+      A key collaborator in phage therapy research, providing the in vitro and in vivo data
+      needed to model phage–bacteria interaction dynamics.

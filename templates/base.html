@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if permalink == '/' %}{{ site.title }}{% else %}{{ page.title }} · {{ site.short_title }}{% endif %}</title>
+  <meta name="description" content="{{ site.tagline | trim }}">
+  <meta property="og:title" content="{{ page.title if permalink != '/' else site.title }}">
+  <meta property="og:description" content="{{ site.tagline | trim }}">
+  <meta property="og:image" content="{{ site.url }}/img/welcome.jpg">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">QSP</span>
+      <span class="brand-text">
+        <span class="brand-name">{{ site.title }}</span>
+        <span class="brand-aff">{{ site.affiliation }}</span>
+      </span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+    <label for="nav-toggle" class="nav-button" aria-hidden="true"><span></span></label>
+    <nav class="site-nav" aria-label="Main">
+      {% for item in site.nav %}
+      <a href="{{ item.url }}"{% if item.url == permalink or (item.url == '/people/' and permalink == '/pi/') %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>{{ site.title }}</strong><br>
+      {{ site.affiliation }}<br>
+      <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>
+    </div>
+    <div class="footer-meta">
+      {{ site.footer_note | replace('{year}', year) }}<br>
+      <span class="muted">Last updated {{ built.strftime('%B %Y') }}</span>
+    </div>
+  </div>
+</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>

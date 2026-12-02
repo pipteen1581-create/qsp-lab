@@ -1,0 +1,10 @@
+<div class="person">
+  {% if m.photo %}<img class="avatar" src="/img/people/{{ m.photo }}" alt="Photo of {{ m.name }}" loading="lazy">
+  {% else %}<span class="avatar avatar-ph" aria-hidden="true">{{ m.name | initials }}</span>{% endif %}
+  <div>
+    <strong class="person-name">{% if m.page %}<a href="{{ m.page }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}{% if m.degrees %}<span class="deg">, {{ m.degrees }}</span>{% endif %}</strong>
+    {% if m.role %}<span class="person-role">{{ m.role }}</span>{% endif %}
+    {% if m.interests %}<span class="person-int">{{ m.interests }}</span>{% endif %}
+    {% if m.email %}<a class="person-mail" href="mailto:{{ m.email }}">{{ m.email }}</a>{% endif %}
+  </div>
+</div>
